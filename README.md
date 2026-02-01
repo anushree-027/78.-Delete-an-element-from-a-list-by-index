@@ -1,0 +1,1 @@
+# 78.-Delete-an-element-from-a-list-by-index
